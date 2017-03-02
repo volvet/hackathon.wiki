@@ -8,45 +8,47 @@
   * Web Plugin/Non-Plugin(JS Interface)
 
 ## APIs
-  createAgoraRtcEngine    //Create RTC Engine
+  **createAgoraRtcEngine**    *//Create RTC Engine*
 
-  IRtcEngine::initialize  //Initialize RTC Engine,  parameters are event handler and appId
+  **IRtcEngine::initialize**  *//Initialize RTC Engine,  parameters are event handler and appId*
 
-  IRTCEngine::setChannleProfile //Set Channel profile,   the parameter can be COMMUNICATION,  BROADCASTING or GAME
+  **IRTCEngine::setChannleProfile** *//Set Channel profile,   the parameter can be COMMUNICATION,  BROADCASTING or GAME*
 
-  IRTCEngine::joinChannel  //Join conference,  create a conference if it is not existed. 
+  **IRTCEngine::setClientRole**  *// ONLY for BROADCASTING mode,  specify the user is broadcaster or  audience*
 
-  IRTCEngine::enableAudio  // default on
+  **IRTCEngine::joinChannel**  *//Join conference,  create a conference if it is not existed.*
 
-  IRTCEngine::disableAudio 
+  **IRTCEngine::enableAudio**  *// default on*
 
-  IRTCEngine::enableVideo  // default off
+  **IRTCEngine::disableAudio**
 
-  IRTCEngine::disableVideo 
+  **IRTCEngine::enableVideo**  *// default off*
 
-  IRTCEngine::setVideoProfile // set video max resolution, frame rate, bitrate. 
+  **IRTCEngine::disableVideo**
 
-  IRTCEngine::setLocalVideo // set window handle, render mode for local video
+  **IRTCEngine::setVideoProfile**  *// set video max resolution, frame rate, bitrate*
 
-  IRTCEngine::setRemoteVideo // set window handle, render mode for remote video specified by the UID
+  **IRTCEngine::setLocalVideo** *// set window handle, render mode for local video*
 
-  IRTCEngine::startProview  // start video 
+  **IRTCEngine::setRemoteVideo** *// set window handle, render mode for remote video specified by the UID*
 
-  IRTCEngine::stopPreview   // stop video
+  **IRTCEngine::startProview**  *// start video*
 
-  IRTCEngine::startScreenCapture // start screen share,  the parameter is the handle of window,  NULL means share the full screen. 
+  **IRTCEngine::stopPreview**   *// stop video*
 
-  IRTCEngine::setScreenCaptureWindow // set shared window handle 
+  **IRTCEngine::startScreenCapture** *// start screen share,  the parameter is the handle of window,  NULL means share the full screen.*
 
-  IRTCEngine::stopScreenCapture // stop screen share 
+  **IRTCEngine::setScreenCaptureWindow** *// set shared window handle*
 
-  IRTCEngine::setEncryptionSecret  //
+  **IRTCEngine::stopScreenCapture** *// stop screen share*
 
-  IRCEngine::setEncryptionMode  //  set encrption mode, default is AES-128-XTS
+  **IRTCEngine::setEncryptionSecret**  //
 
-  IRTCEngine::createDataStream  //  for data share 
+  **IRCEngine::setEncryptionMode**  *//  set encrption mode, default is AES-128-XTS*
 
-  IRTCEngine::sendStreamMessage // send data to the attendees in the channel
+  **IRTCEngine::createDataStream**  *//  for data share*
+
+  **IRTCEngine::sendStreamMessage** *// send data to the attendees in the channel*
 
 
 
