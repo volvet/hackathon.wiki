@@ -18,6 +18,8 @@
 
   **IRTCEngine::joinChannel**  *//Join conference,  create a conference if it is not existed.*
 
+  **IRTCEngine::leaveChannel** *//Leave conference
+
   **IRTCEngine::enableAudio**  *// default on*
 
   **IRTCEngine::disableAudio**
@@ -32,7 +34,7 @@
 
   **IRTCEngine::setRemoteVideo** *// set window handle, render mode for remote video specified by the UID*
 
-  **IRTCEngine::startProview**  *// start video*
+  **IRTCEngine::startPreview**  *// start video*
 
   **IRTCEngine::stopPreview**   *// stop video*
 
@@ -42,6 +44,14 @@
 
   **IRTCEngine::stopScreenCapture** *// stop screen share*
 
+  **IRTCEngine::muteLocalAudioStream** 
+  
+  **IRTCEngine::muteRemoteAudiostream**
+
+  **IRTCEngine::muteLocalVideostream**
+
+  **IRTCEngine::muteRemoteVideoStream**
+
   **IRTCEngine::setEncryptionSecret**  //
 
   **IRCEngine::setEncryptionMode**  *//  set encrption mode, default is AES-128-XTS*
@@ -49,6 +59,10 @@
   **IRTCEngine::createDataStream**  *//  for data share*
 
   **IRTCEngine::sendStreamMessage** *// send data to the attendees in the channel*
+
+  **IRTCEngine::startRecordService**
+
+  **IRTCEngine::stopRecordService**
 
 
 
