@@ -18,7 +18,7 @@
 
   **IRTCEngine::joinChannel**  *//Join conference,  create a conference if it is not existed.*
 
-  **IRTCEngine::leaveChannel** *//Leave conference
+  **IRTCEngine::leaveChannel** *//Leave conference*
 
   **IRTCEngine::enableAudio**  *// default on*
 
